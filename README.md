@@ -4,7 +4,7 @@
 
 **A playful one-page portfolio where a chrome claw picks cardboard boxes out of a pile and opens them to reveal each section.**
 
-[**▶ View the live site**](https://{{OWNER}}.github.io/{{REPO}}/)
+[**▶ View the live site**](https://allankerry.github.io/claw-portfolio/)
 
 ![HTML5](https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white)
